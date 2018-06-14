@@ -30,5 +30,8 @@ hérna eru nokkrar myndir sem mér fannst flottar(
 
 svo hef ég alltaf fundist the joker úr batman vera awesome svo það væri kannski gaman ef hann myndi koma fyrir alveg vel geðveikur á [svip](https://github.com/ranra/tattoo/blob/master/tattoo/c2279283ca7dceced259f16f9f836027.jpg)
 
+það sem ég fann var flest svart og rautt ég er mjög hrifinn af rauðum  en er svosem opinn fyrir fleiri litum en hallast samt mest að svörtu og rauðu tattoo
+er viss um að þú getir hannað eitthvað svakalegt útúr þessu  hlakka til að sjá.
+
 
 
