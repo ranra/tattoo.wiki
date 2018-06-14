@@ -14,9 +14,21 @@ svona munstur er líka að heilla mig(
 ) er samt hrifnari af því  í þessu formi (
 [1](https://github.com/ranra/tattoo/blob/master/tattoo/7bd153c87c014daec87fe619b72b9783%20(1).jpg), 
 [2](https://github.com/ranra/tattoo/blob/master/tattoo/7244e16eb6d25ff71d580a04663a514e.jpg), 
-[3](https://github.com/ranra/tattoo/blob/master/tattoo/f8ceab56d54dab779afa2d39a71d6664.jpg))  
+[3](https://github.com/ranra/tattoo/blob/master/tattoo/f8ceab56d54dab779afa2d39a71d6664.jpg), 
+[4](https://github.com/ranra/tattoo/blob/master/tattoo/14b207b98a43abb16cff6464ba2d564b.jpg))  
 
 finnst voða flott svona "[splatt](https://github.com/ranra/tattoo/blob/master/tattoo/0f31277a4b12e980d404f623a534f7d2.jpg)" tattoo  
+hérna eru nokkrar myndir sem mér fannst flottar(
+[1](https://github.com/ranra/tattoo/blob/master/tattoo/19a7de225974fea3b4f695bc7c977ab0.jpg), 
+[2](https://github.com/ranra/tattoo/blob/master/tattoo/97f41b7a943b7d4d349a25833bfcac1f.jpg), 
+[3](https://github.com/ranra/tattoo/blob/master/tattoo/db3d04c181131221aa28f588b3984b70.jpg), 
+[4](https://github.com/ranra/tattoo/blob/master/tattoo/31bde2a50e1c32cb6c1313dd3a6750c0.jpg), 
+[5](https://github.com/ranra/tattoo/blob/master/tattoo/9dc82b7804ad64df11a57e54e0efb152.jpg), 
+[6](https://github.com/ranra/tattoo/blob/master/tattoo/oberarm-tattoo-tribal-blumen-reisen.jpg), 
+[7](https://github.com/ranra/tattoo/blob/master/tattoo/881e25a244f1cf4847849ff4094545a8.jpg)
+)
+
+svo hef ég alltaf fundist the joker úr batman vera awesome svo það væri kannski gaman ef hann myndi koma fyrir alveg vel geðveikur á [svip](https://github.com/ranra/tattoo/blob/master/tattoo/c2279283ca7dceced259f16f9f836027.jpg)
 
 
 
